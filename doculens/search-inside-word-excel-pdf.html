@@ -1,0 +1,100 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>How to search inside Word, Excel and PDF files on Windows (2026)</title>
+<meta name="description" content="Windows Search only looks at filenames. Here are the four real ways to search the text inside thousands of Word, Excel, PowerPoint and PDF files on Windows 10 and 11 — with the free options and the paid ones, and which fits a normal office, not a developer.">
+<link rel="canonical" href="https://junhui-721.github.io/doculens/search-inside-word-excel-pdf.html">
+<meta property="og:title" content="How to search inside Word, Excel and PDF files on Windows">
+<meta property="og:description" content="Four real ways to find text inside your documents on Windows — and why Windows Search alone is not one of them.">
+<meta property="og:type" content="article">
+<link rel="stylesheet" href="/doculens/site.css">
+</head>
+<body>
+<div class="wrap">
+
+<header>
+  <a class="logo" href="/doculens/">Docu<span>Lens</span></a>
+  <nav>
+    <a href="/doculens/">Home</a>
+    <a href="/doculens/doculens-vs-everything.html">vs Everything</a>
+    <a href="/doculens/document-manager-vs-file-search.html">Manager vs search</a>
+    <a href="/doculens/#pricing">Pricing</a>
+  </nav>
+</header>
+
+<p class="crumb">Guide · Windows 10 / 11 · updated November 2026</p>
+<h1 class="article">How to search inside Word, Excel and PDF files on Windows</h1>
+<p class="sub">You remember the sentence, not the filename. Windows Search can’t help with that — it indexes names and a bit of metadata, not the text inside Office files. Here are the four approaches that actually work, ranked by how much effort they demand from you.</p>
+
+<section class="card">
+  <h2>The problem, stated plainly</h2>
+  <p>Suppose you have 4,000 documents spread over a decade of project folders. You need “the lease amendment where the rent review clause was moved to March”. You know it exists. You do not know the file name, the folder, or the year.</p>
+  <p>Filename search — the kind Everything does so brilliantly — fails here, because the file is called <code>scan_0041.pdf</code>. What has to be searched is the text inside the document, and that requires an index: something that reads every file once, extracts the words, and remembers where they came from.</p>
+  <p class="small">Windows’ own Search box does attempt content indexing, but it is off or partial on most machines, it skips folders you never added, and it gives up on large PDFs and scanned pages. In practice most people find it unreliable enough to stop using it.</p>
+</section>
+
+<section class="card">
+  <h2>Approach 1 — free full-text indexers (good, if you accept the interface)</h2>
+  <p>Two free tools do the core job: <b>DocFetcher</b> (open source, cross-platform) and <b>AnyTXT Searcher</b> (Windows). Both build an index of the text inside PDF, Word, Excel and PowerPoint files, then let you query it.</p>
+  <p>What you give up: a 2010-era interface, keyword-only matching (searching “rent review” will not find a document that says “review of rent”), no global hotkey, no OCR for scanned pages, and manual re-indexing when folders move.</p>
+  <p class="small">Cost: free. Time to first useful result: an hour or two of setup, including waiting for the index.</p>
+</section>
+
+<section class="card">
+  <h2>Approach 2 — paid desktop search, built for business</h2>
+  <p><b>Copernic Desktop Search</b> (from about $29/year) and <b>X1 Search</b> (around $100/seat/year) are the established commercial options. They index files, email and attachments together, which matters if your documents live half in Outlook.</p>
+  <p>What you give up: a subscription that renews whether or not you need the new version, and an email-centric design that assumes your working life revolves around an inbox.</p>
+  <p class="small">Cost: recurring. Best fit: an office where Outlook is the filing cabinet.</p>
+</section>
+
+<section class="card">
+  <h2>Approach 3 — search the folder you are already in</h2>
+  <p><b>FileLocator Pro</b> (from $79/user) and its free sibling <b>Agent Ransack</b> scan files on demand instead of indexing them. Results are always current, which is genuinely useful when you are digging through a known folder of contracts or logs. On a whole drive, though, the scan is slow, and the interface is built for people who like regex.</p>
+  <p class="small">Cost: free to $79. Best fit: one folder, one precise search, right now.</p>
+</section>
+
+<section class="card">
+  <h2>Approach 4 — a document manager instead of a search box</h2>
+  <p>All three approaches above treat your files as a haystack and ask you to describe the needle. The alternative is to build a catalogue once — every Word, Excel, PowerPoint, PDF, archive and ebook file, with its text — and then both search and browse it.</p>
+  <p>That is what <b>DocuLens</b> does on Windows. It indexes in place (nothing is uploaded, no account, no server), searches the text of a keystroke, looks inside <code>zip</code>, <code>7z</code>, <code>rar</code> and <code>epub</code> without unpacking them, reads scanned pages with on-device OCR, and adds collections by type, date, size and project folder — so “all invoices from 2024” is a filter, not a query you have to compose.</p>
+  <p>It also handles the part every search tool ignores: duplicate and near-duplicate detection, and previewed bulk rename/move. Because the index is a local file, you can delete it and start over at any time.</p>
+  <p class="buybar">
+    <a class="btn" href="/doculens/#pricing">Try it — 14 days, no signup</a>
+    <a class="btn ghost" href="/doculens/doculens-vs-everything.html">How it compares to Everything</a>
+  </p>
+</section>
+
+<section class="card">
+  <h2>Which one should you pick?</h2>
+  <table>
+    <tr><th>If your situation is…</th><th>Use</th></tr>
+    <tr><td>You mainly forget file names</td><td>Everything (free) — nothing beats it for names</td></tr>
+    <tr><td>You need text search occasionally, and you are comfortable with rough interfaces</td><td>DocFetcher (free)</td></tr>
+    <tr><td>Your documents and email belong in one search</td><td>Copernic or X1</td></tr>
+    <tr><td>You want one precise search inside one folder</td><td>Agent Ransack</td></tr>
+    <tr><td>Your documents are a library you keep coming back to — thousands of files, years deep</td><td><a href="/doculens/">DocuLens</a> ($29 once)</td></tr>
+  </table>
+  <p class="small" style="margin-top:14px">The honest summary: free tools will find your file. A manager will let you stop hunting for it in the first place.</p>
+</section>
+
+<section class="card">
+  <h2>Three things that make indexing work</h2>
+  <ol class="steps">
+    <li><strong>Index the folders you actually use.</strong> Pointing at an entire drive, including network shares and cloud sync folders, is how indexes become slow and stale. Start with two or three project folders.</li>
+    <li><strong>Let the first pass finish.</strong> A few thousand documents takes minutes, not hours, but searches are misleading until it completes.</li>
+    <li><strong>Keep the index with the work.</strong> If your files live on an external drive, put the index on the same drive so it travels with the data.</li>
+  </ol>
+</section>
+
+<footer>
+  <div class="flexline">
+    <span>© 2026 DocuLens · JUNHUI-HUB</span>
+    <span><a href="/doculens/">Home</a> · <a href="/terms.html">Terms</a> · <a href="/privacy.html">Privacy</a> · <a href="/doculens/refund.html">Refund policy</a> · <a href="mailto:junhui2126@outlook.com">junhui2126@outlook.com</a></span>
+  </div>
+</footer>
+
+</div>
+</body>
+</html>
