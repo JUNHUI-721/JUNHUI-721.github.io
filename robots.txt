@@ -1,3 +1,4 @@
 User-agent: *
 Allow: /
-Sitemap: https://junhui-721.github.io/sitemap.xml
+
+Sitemap: https://junhui-721.github.io/doculens/sitemap.xml
