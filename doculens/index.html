@@ -38,6 +38,14 @@ code{background:#f2f4f7;padding:2px 6px;border-radius:5px;font-size:13px;word-br
 footer{border-top:1px solid var(--line);margin-top:44px;padding:26px 0 60px;color:var(--muted);font-size:13.5px}
 footer a{color:var(--muted)}
 .flexline{display:flex;flex-wrap:wrap;gap:20px}
+.shot{width:100%;border:1px solid var(--line);border-radius:12px;display:block}
+.shots{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:14px;margin-top:6px}
+.guides{list-style:none;padding:0;margin:0}
+.guides li{padding:14px 0;border-bottom:1px solid var(--line)}
+.guides li:last-child{border-bottom:0}
+.guides a{color:var(--ink);font-weight:650;text-decoration:none}
+.guides a:hover{color:var(--brand)}
+.guides p{margin:4px 0 0;color:var(--muted);font-size:14.5px}
 @media(max-width:640px){h1{font-size:30px}.btn{width:100%;text-align:center}}
 </style>
 </head>
@@ -50,13 +58,14 @@ footer a{color:var(--muted)}
     <a href="#features">Features</a>
     <a href="#pricing">Pricing</a>
     <a href="#how">How it works</a>
+    <a href="#guides">Guides</a>
     <a href="/doculens/refund.html">Refund</a>
   </nav>
 </header>
 
 <section class="hero">
   <h1>One index for every document on your computer.</h1>
-  <p class="sub">DocuLens is a local-first document manager for Windows. It indexes the Word, Excel, PowerPoint, PDF, archive and ebook files you already have — and finds them in a keystroke. No account, no cloud, nothing uploaded.</p>
+  <p class="sub"><strong>DocuLens turns thousands of Word, Excel and PDF files into one searchable library — locally, with nothing uploaded.</strong> It reads the text inside your documents, indexes archives and scanned pages in place, and lets you search or browse them in a keystroke. No account, no cloud, no server.</p>
 
   <div class="buybar" id="pricing">
     <a class="btn" href="https://www.paypal.me/JackDonny/29USD" rel="noopener">Buy — $29 one-time</a>
@@ -104,6 +113,19 @@ footer a{color:var(--muted)}
   <p class="small">Every build is reproducible and checked before release. For v2.1.0 the portable executable should hash to:</p>
   <p><code>729f6ef468a5f6ec3620220faa1c2312256479732b6a576233c68f936f07bb39</code></p>
   <p class="small">Check with <code>certutil -hashfile DocuLensIntl-v2.1.0-20261129-portable.exe SHA256</code>. The build is unsigned for now, so Windows SmartScreen may ask you to confirm — “More info → Run anyway”. Source and release notes: <a href="https://github.com/JUNHUI-721/doculens">github.com/JUNHUI-721/doculens</a>.</p>
+</section>
+
+<section class="card" id="guides">
+  <h2>Guides and comparisons</h2>
+  <ul class="guides">
+    <li><a href="/doculens/search-inside-word-excel-pdf.html">How to search inside Word, Excel and PDF files on Windows</a>
+      <p>The four approaches that actually work — free indexers, paid desktop search, on-demand scanners, and a document manager — and which one fits an office rather than a codebase.</p></li>
+    <li><a href="/doculens/doculens-vs-everything.html">DocuLens vs Everything</a>
+      <p>Everything is free and faster at file names. DocuLens is the one that reads what is inside the file. An honest side-by-side, including when to just keep Everything.</p></li>
+    <li><a href="/doculens/document-manager-vs-file-search.html">File search vs a document manager</a>
+      <p>Why a search box stops being enough somewhere around 3,000 files, and what a catalogue adds: collections, duplicate detection, safe bulk actions.</p></li>
+  </ul>
+  <p class="small" style="margin-top:14px">Written after testing DocFetcher, AnyTXT, Copernic, FileLocator and Everything on the same 4,000-document archive. If you think a claim here is wrong, write to <a href="mailto:junhui2126@outlook.com">junhui2126@outlook.com</a> and we will correct it.</p>
 </section>
 
 <footer>
