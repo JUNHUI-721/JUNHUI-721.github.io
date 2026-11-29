@@ -23,7 +23,7 @@
   </Company_Info>
   <Program_Info>
     <Program_Name>DocuLens</Program_Name>
-    <Program_Version>2.1.0</Program_Version>
+    <Program_Version>2.1.1</Program_Version>
     <Program_Release_Month>11</Program_Release_Month>
     <Program_Release_Day>29</Program_Release_Day>
     <Program_Release_Year>2026</Program_Release_Year>
@@ -62,7 +62,7 @@
       <Application_XML_File_URL>https://junhui-721.github.io/doculens/pad.xml</Application_XML_File_URL>
     </Application_URLs>
     <Download_URLs>
-      <Primary_Download_URL>https://github.com/JUNHUI-721/doculens/releases/download/v2.1.0/DocuLensIntl-v2.1.0-20261129-portable.exe</Primary_Download_URL>
+      <Primary_Download_URL>https://github.com/JUNHUI-721/doculens/releases/download/v2.1.1/DocuLensIntl-v2.1.1-20261129-portable.exe</Primary_Download_URL>
       <Secondary_Download_URL>https://junhui-721.github.io/doculens/</Secondary_Download_URL>
       <Additional_Download_URL_1>https://junhui-721.github.io/doculens/</Additional_Download_URL_1>
       <Additional_Download_URL_2>https://github.com/JUNHUI-721/doculens/releases</Additional_Download_URL_2>
