@@ -18,12 +18,12 @@ This page documents the exit codes returned by the installer, as required by the
 <tr><th>Scenario</th><th>Exit code</th><th>Meaning</th></tr>
 <tr><td>Install succeeded</td><td>0</td><td>Application installed successfully.</td></tr>
 <tr><td>User cancelled installation</td><td>2</td><td>The user cancelled the installation (not reachable in fully silent mode).</td></tr>
-<tr><td>Application already exists</td><td>0</td><td>A previous version is present; the installer upgrades it in place and succeeds.</td></tr>
-<tr><td>Install already in progress</td><td>1</td><td>Setup could not start because another instance is running.</td></tr>
+<tr><td>Application already exists</td><td>1638</td><td>A previous version is already present on the device; the installer upgrades it in place.</td></tr>
+<tr><td>Install already in progress</td><td>1618</td><td>Another installation is already running.</td></tr>
 <tr><td>Disk space full</td><td>4</td><td>Fatal error during installation, typically insufficient disk space.</td></tr>
-<tr><td>Restart required</td><td>0</td><td>No restart is required; the installer never reboots the machine (<code>/NORESTART</code>).</td></tr>
-<tr><td>Network failure</td><td>4</td><td>Fatal error during installation.</td></tr>
-<tr><td>Package rejected during install</td><td>1</td><td>Setup was blocked from initializing by device policy.</td></tr>
+<tr><td>Restart required</td><td>3010</td><td>A restart is required to complete the installation.</td></tr>
+<tr><td>Network failure</td><td>1603</td><td>A fatal error occurred during installation (generic failure).</td></tr>
+<tr><td>Package rejected during install</td><td>8</td><td>Setup could not obtain the privileges it requires; blocked by device policy.</td></tr>
 </table>
 
 <h2>Full exit code list</h2>
