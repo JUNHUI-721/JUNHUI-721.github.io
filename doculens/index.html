@@ -111,6 +111,46 @@ footer a{color:var(--muted)}
   ]
 }
 </script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "Does DocuLens upload my documents?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "No. There is no server component and no telemetry of file contents. The index is a local database file you can delete at any time."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What happens after the 14-day trial?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Search, collections and bulk actions lock. Your index and settings stay intact — paste a licence key and everything comes back."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Is DocuLens a subscription?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "No. One payment covers one PC with lifetime use. Updates are free for a year; after that the app keeps working exactly as it is."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Can I get a refund?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes — 14 days, no questions asked. Reply to your payment receipt or use the refund page."
+      }
+    }
+  ]
+}
+</script>
 </head>
 <body>
 <div class="wrap">
@@ -195,7 +235,7 @@ footer a{color:var(--muted)}
 
 <section class="card">
   <h2>Verify your download</h2>
-  <p class="small">Every build is reproducible and checked before release. For v2.1.2 the portable executable should hash to:</p>
+  <p class="small">Every build is hashed and recorded before release, so you can check the file you downloaded is the one we shipped. For v2.1.2 the portable executable should hash to:</p>
   <p><code>FB1D2F02DF943235EFF801BC73808033F7AB34687A1E4D9DEE1463465CED5D3D</code></p>
   <p class="small">Check with <code>certutil -hashfile DocuLensIntl-v2.1.2-20261130-portable.exe SHA256</code>. The build is unsigned for now, so Windows SmartScreen may ask you to confirm — “More info → Run anyway”. The installer <code>DocuLensSetup-v2.1.2-20261130.exe</code> should hash to <code>9EF6D6ECBC8A7BAFF107ECAEBB940E8B9875BB8253FDDEED66B0F5D465C9C555</code>. Source and release notes: <a href="https://github.com/JUNHUI-721/doculens">github.com/JUNHUI-721/doculens</a>.</p>
 </section>
