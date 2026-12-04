@@ -180,7 +180,7 @@ footer a{color:var(--muted)}
     <a class="btn ghost" href="https://apps.microsoft.com/detail/9P4SLDP6QMLR" rel="noopener" aria-label="Microsoft Store listing, currently in certification">Microsoft Store — in certification</a>
   </div>
   <p class="small" style="margin:10px 0 0">In Microsoft Store the app is free to install and runs a 14-day full-feature trial; the lifetime licence for one PC is bought here for <b>$19</b>. Same binary, same offline index — pick whichever install you prefer.</p>
-  <p class="small" id="store-status" style="margin:6px 0 0">The Microsoft Store listing is still in certification (submitted 30 Nov). Until it goes live, the store link may show “product not found” — the direct downloads above are the same build and install today.</p>
+  <p class="small" id="store-status" style="margin:6px 0 0">The Microsoft Store copy ships as an .msix package that Microsoft re-signs after certification, so it installs without a publisher warning. The listing is still in certification, so the store link may show “product not found” — the direct downloads above are the same build and install today, unsigned.</p>
   <p class="price"><b>$19</b> early-bird price · regular $29 · single licence, one PC, lifetime use · 1 year of updates included · <b>14-day free trial</b> first, no signup needed</p>
   <p class="small" style="margin:6px 0 0">PayPal should show <b>19.00 USD</b> before you confirm. If it shows any other amount, stop and write to <a href="mailto:junhui2126@outlook.com">junhui2126@outlook.com</a> — the link is a shared payment page, so check the figure.</p>
 </section>
@@ -239,9 +239,11 @@ footer a{color:var(--muted)}
 
 <section class="card">
   <h2>Verify your download</h2>
-  <p class="small">Every build is hashed and recorded before release, so you can check the file you downloaded is the one we shipped. For v2.1.4 the portable executable should hash to:</p>
-  <p><code>2E9DE76BED48F4168F94A460844BE8E050A7B7B6FDDAD55E4C5CCBB540FF20CD</code></p>
-  <p class="small">Check with <code>certutil -hashfile DocuLensIntl-v2.1.4-20261204-portable.exe SHA256</code>. The build is unsigned for now, so Windows SmartScreen may ask you to confirm — “More info → Run anyway”. The installer <code>DocuLensSetup-v2.1.4-20261204.exe</code> should hash to <code>0781C125AE27614FD211E0EDAD32902FD9AA6DDDADF1F4F3533554CC04087B81</code>. Source and release notes: <a href="https://github.com/JUNHUI-721/doculens">github.com/JUNHUI-721/doculens</a>.</p>
+  <p class="small">Every build is hashed and recorded before release, so you can check the file you downloaded is the one we shipped. For v2.1.4 there are two roads to the same binary:</p>
+  <p class="small"><b>Microsoft Store copy</b> — an .msix that Microsoft signs after certification, so it installs with no publisher warning.<br>
+  <b>Portable</b> <code>DocuLensIntl-v2.1.4-20261204-portable.exe</code> — unsigned, SHA-256 <code>2E9DE76BED48F4168F94A460844BE8E050A7B7B6FDDAD55E4C5CCBB540FF20CD</code><br>
+  <b>Installer</b> <code>DocuLensSetup-v2.1.4-20261204.exe</code> — unsigned, SHA-256 <code>0781C125AE27614FD211E0EDAD32902FD9AA6DDDADF1F4F3533554CC04087B81</code></p>
+  <p class="small">Check with <code>certutil -hashfile &lt;file&gt; SHA256</code>. The two direct downloads are not code-signed yet, so Windows SmartScreen may show “Unknown publisher” — choose “More info → Run anyway”. Source and release notes: <a href="https://github.com/JUNHUI-721/doculens">github.com/JUNHUI-721/doculens</a>.</p>
 </section>
 
 <section class="card" id="guides">
